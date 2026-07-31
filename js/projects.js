@@ -23,7 +23,7 @@ export const PROJECTS = [
       accents: ["#c96f4a", "#d9a441", "#7d9b76", "#5f7fa8"],
       text: "#efe6d2",
     },
-    dims: { height: 2.66, depth: 1.72, thickness: 0.46 },
+    dims: { height: 1.88, depth: 1.30, thickness: 0.44 },
     sections: [
       {
         heading: "Overview",
@@ -77,7 +77,7 @@ export const PROJECTS = [
       accents: ["#f4e9d8", "#8c3c1f"],
       text: "#f8efe0",
     },
-    dims: { height: 2.5, depth: 1.66, thickness: 0.38 },
+    dims: { height: 1.76, depth: 1.24, thickness: 0.36 },
     sections: [
       {
         heading: "Overview",
@@ -131,7 +131,7 @@ export const PROJECTS = [
       accents: ["#e9ddba", "#8fae94"],
       text: "#f0e8cf",
     },
-    dims: { height: 2.72, depth: 1.74, thickness: 0.48 },
+    dims: { height: 1.94, depth: 1.33, thickness: 0.46 },
     sections: [
       {
         heading: "Overview",
@@ -185,7 +185,7 @@ export const PROJECTS = [
       accents: ["#2c1f10", "#f2e3c4"],
       text: "#241a0d",
     },
-    dims: { height: 2.56, depth: 1.68, thickness: 0.4 },
+    dims: { height: 1.80, depth: 1.26, thickness: 0.38 },
     sections: [
       {
         heading: "Overview",
@@ -239,7 +239,7 @@ export const PROJECTS = [
       accents: ["#dfe3ee", "#8fa0cc"],
       text: "#e7eaf4",
     },
-    dims: { height: 2.76, depth: 1.76, thickness: 0.5 },
+    dims: { height: 1.98, depth: 1.35, thickness: 0.48 },
     sections: [
       {
         heading: "Overview",

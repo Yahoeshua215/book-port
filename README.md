@@ -1,14 +1,27 @@
 # book-port — 3D bookshelf portfolio
 
 A Stripe-Press-inspired portfolio for Josh Marowitz (Staff Product Designer,
-OneSignal). Five case studies live as books on a single minimal shelf,
-rendered in 3D with Three.js.
+OneSignal). A four-shelf bookcase holds a full run of books; five of them are
+the case studies. Rendered in 3D with Three.js.
+
+## Marked volumes
+
+Only five books open. Rather than a UI badge, they're marked the way a real
+shelf marks a book you're reading:
+
+- **Gilt spines** — foil title, bands, and monogram driven by a separate
+  emissive mask, so the gilding genuinely catches light. It breathes slowly,
+  each volume out of phase with its neighbours. Filler books are flat matte.
+- **A ribbon bookmark** rising out of the top of the block — one consistent
+  amber across all five, so it reads as a single signal.
+- **They stand proud** of the flush row line, breaking its rhythm.
 
 ## Interactions
 
-- **Hover** a book — it eases off the shelf and a caption appears.
-- **Click** a book — it spins off the shelf onto its own page: the book
-  floats on the left, the case study slides in on the right.
+- **Hover** a marked book — it pulls clear of the row, the gilt brightens,
+  and a caption appears.
+- **Click** — it spins off the shelf onto its own page: the book floats on
+  the left, the case study slides in on the right.
 - **Back to the shelf** (or `Esc`, or clicking the empty stage) returns the
   book; **Next** at the bottom of a case study flows to the following book.
 
@@ -29,8 +42,8 @@ build step.
 ```
 index.html        page shell, import map, panel markup
 css/style.css     typography + detail-panel styling
-js/main.js        Three.js scene, shelf, animations, interactions
-js/covers.js      procedural cover/spine artwork (canvas textures)
+js/main.js        Three.js scene, bookcase, shelf layout, interactions
+js/covers.js      procedural cover/spine/gilt artwork (canvas textures)
 js/projects.js    the five case studies (demo copy for now)
 vendor/           three.js r160, vendored so the site works offline
 ```

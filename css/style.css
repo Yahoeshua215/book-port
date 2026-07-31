@@ -104,9 +104,15 @@ body {
 #caption {
   position: absolute;
   left: 50%;
-  bottom: 12%;
+  bottom: 76px;
   transform: translateX(-50%) translateY(6px);
   text-align: center;
+  padding: 12px 26px 13px;
+  border-radius: 4px;
+  background: rgba(244, 239, 230, 0.86);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+  box-shadow: 0 10px 30px rgba(32, 29, 24, 0.14);
   opacity: 0;
   transition: opacity 0.35s ease, transform 0.35s ease;
   pointer-events: none;
@@ -140,8 +146,13 @@ body {
 #hint {
   position: absolute;
   left: 50%;
-  bottom: 34px;
+  bottom: 30px;
   transform: translateX(-50%);
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(244, 239, 230, 0.82);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.16em;
